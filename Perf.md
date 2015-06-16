@@ -1,6 +1,10 @@
-
-
 # API
+
+Perf オブジェクトは WebModule 名前空間に配置されています。  
+利用時は `window.WebModule.Perf.xxx` と記述してください。
+
+
+
 
 - [new Perf](#perf) - インスタンスを生成します
 - 計測
